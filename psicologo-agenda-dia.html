@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Agenda Dia Psicólogo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do psicólogo">
+        <a href="psicologo-gamificacao.html">Gamificação</a>
+        <a href="psicologo-notificacoes.html">Notificações</a>
+        <a href="psicologo-agenda-mes.html" class="active">Agenda</a>
+        <a href="psicologo-pacientes.html">Pacientes</a>
+        <a href="psicologo-perfil.html">Perfil</a>
+        <!-- botão sair que o JS já trata -->
+        <button id="btn-sair" class="btn btn-danger" type="button">Sair</button>
+      </nav>
+    </header>
+
+    <main class="app-main app-card-wide">
+      <section class="day-header" aria-labelledby="titulo-dia-config">
+        <!-- o JS não usa esses textos, então podem ser estáticos -->
+        <h2 id="titulo-dia-config">Agenda do dia</h2>
+        <span class="day-number">Dia selecionado</span>
+      </section>
+
+      <p class="helper-text">
+        Abaixo estão as consultas agendadas para o dia selecionado no calendário.
+      </p>
+
+      <!-- ESTE CONTÊINER É IMPORTANTE: o JS setupPsicologoAgendaDia preenche aqui -->
+      <section class="lista-consultas" aria-label="Consultas do dia">
+        <!-- o JavaScript irá substituir este conteúdo por divs com cada consulta -->
+        <p class="helper-text">
+          Carregando consultas...
+        </p>
+      </section>
+
+      <div class="form-group">
+        <a href="psicologo-agenda-mes.html" class="btn btn-secondary">Voltar para o mês</a>
+      </div>
+    </main>
+  </div>
+
+  <script src="app-local.js"></script>
+</body>
+</html>

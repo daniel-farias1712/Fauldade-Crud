@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Consulta Marcada</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do paciente">
+        <a href="paciente-gamificacao.html">Gamificação</a>
+        <a href="paciente-notificacoes.html">Notificações</a>
+        <a href="paciente-agenda-mes.html" class="active">Agendamento</a>
+        <a href="paciente-lista-psicologos.html">Psicólogos</a>
+        <a href="paciente-perfil.html">Perfil</a>
+        <!-- Quando tiver back-end, essa âncora pode virar um POST /logout via outra tela/JS -->
+        <a href="#" id="btn-sair" class="btn btn-danger">Sair</a>
+
+      </nav>
+    </header>
+
+    <main class="app-main app-card-wide">
+      <section class="day-header" aria-labelledby="titulo-dia">
+        <h2 id="titulo-dia">Terça</h2>
+        <span class="day-number">2</span>
+      </section>
+
+      <section class="appointment-details" aria-label="Consulta marcada">
+  <!-- preenchido via JS -->
+</section>
+
+     <section class="time-slots" aria-label="Horários disponíveis">
+  <div class="time-slot">
+    <span>15:00 - 16:00</span>
+    <a href="paciente-agenda-mes.html" class="btn btn-primary">
+      Ver minha agenda
+    </a>
+  </div>
+</section>
+
+
+      <div class="form-group">
+        <a href="paciente-agenda-mes.html" class="btn btn-secondary">Voltar</a>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <p>&copy; 2025 Psiagenda. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+  <script src="app-local.js"></script>
+</body>
+</html>

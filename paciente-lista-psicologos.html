@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Psicólogos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do paciente">
+        <a href="paciente-gamificacao.html">Gamificação</a>
+        <a href="paciente-notificacoes.html">Notificações</a>
+        <a href="paciente-agenda-mes.html">Agendamento</a>
+        <a href="paciente-lista-psicologos.html" class="active">Psicólogos</a>
+        <a href="paciente-perfil.html">Perfil</a>
+        <a href="#" id="btn-sair" class="btn btn-danger">Sair</a>
+
+      </nav>
+    </header>
+
+    <main class="app-main">
+  <header class="list-header">
+    <h1>Psicólogos</h1>
+    <form class="search-form" role="search">
+      <label class="sr-only" for="busca-psicologos">Buscar psicólogos</label>
+      <div class="search-input-wrapper">
+        <span class="search-icon">Q</span>
+        <input
+          id="busca-psicologos"
+          class="search-input"
+          type="search"
+          placeholder="Pesquise por psicólogo"
+          name="q"
+        >
+      </div>
+    </form>
+  </header>
+
+  <section class="list-grid" aria-label="Lista de psicólogos disponíveis">
+    <!-- cards via JS -->
+  </section>
+</main>
+
+    <footer class="app-footer">
+      <p>&copy; 2025 Psiagenda. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+  <script src="app-local.js"></script>
+</body>
+</html>

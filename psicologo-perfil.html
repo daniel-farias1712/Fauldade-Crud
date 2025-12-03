@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Perfil Psicólogo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do psicólogo">
+        <a href="psicologo-gamificacao.html">Gamificação</a>
+        <a href="psicologo-notificacoes.html">Notificações</a>
+        <a href="psicologo-agenda-mes.html">Agenda</a>
+        <a href="psicologo-pacientes.html">Pacientes</a>
+        <a href="psicologo-perfil.html" class="active">Perfil</a>
+        <button id="btn-sair" class="btn btn-danger" type="button">Sair</button>
+      </nav>
+    </header>
+
+    <main class="app-main app-card-wide">
+  <!-- Cartão principal do psicólogo -->
+  <section class="profile-block" aria-label="Resumo do psicólogo" style="display: flex; gap: 24px; align-items: flex-start;">
+    <!-- Avatar / foto -->
+    <div>
+      <div class="avatar-circle">
+        <span class="avatar-initial">P</span>
+      </div>
+    </div>
+
+    <!-- Dados principais -->
+    <div style="flex: 1;">
+      <p>
+        <strong class="perfil-nome">Nome do psicólogo</strong>
+        <button class="btn-link inline-edit" data-campo="nome" type="button">✎</button>
+      </p>
+
+      <p>
+        Telefone:
+        <span class="perfil-telefone">(xx) xxxxx-xxxx</span>
+        <button class="btn-link inline-edit" data-campo="telefone" type="button">✎</button>
+      </p>
+
+      <p>
+        CRP:
+        <span class="perfil-crm">XX/XXXXXX</span>
+        <button class="btn-link inline-edit" data-campo="crp" type="button">✎</button>
+      </p>
+
+      <p>
+        Especialidade:
+        <span class="perfil-especialidade">xxxxxxxx</span>
+        <button class="btn-link inline-edit" data-campo="especialidade" type="button">✎</button>
+      </p>
+
+      <p>
+        Localização:
+        <span class="perfil-localizacao">não informada</span>
+        <button class="btn-link inline-edit" data-campo="localizacao" type="button">✎</button>
+      </p>
+
+      <p style="margin-top: 12px;">
+        <span class="perfil-bio">
+          Descreva brevemente sua formação e experiência.
+        </span>
+        <button class="btn-link inline-edit" data-campo="bio" type="button">✎</button>
+      </p>
+
+      <p style="margin-top: 8px;">
+        <p class="perfil-valor">
+  Inserir o valor de sua consulta: xxxx/hora
+</p>
+
+        <button class="btn-link inline-edit" data-campo="valorConsulta" type="button">✎</button>
+      </p>
+    </div>
+
+    <!-- “Adicionar vídeo” ao lado direito -->
+    <div style="min-width: 160px; text-align: center;">
+      <button class="btn btn-secondary btn-editar-video" type="button">
+        adicionar vídeo
+      </button>
+    </div>
+  </section>
+
+  <!-- Vídeo de apresentação abaixo (mock local) -->
+  <section class="profile-block" aria-label="Vídeo de apresentação">
+    <p><strong>Vídeo de apresentação</strong></p>
+    <video
+      controls
+      width="100%"
+      style="max-width: 480px; margin-top: 8px; border-radius: 8px;"
+    >
+      <source src="video-apresentacao.mp4" type="video/mp4">
+      Não há nenhum vídeo com formato ou tipo MIME suportados.
+    </video>
+  </section>
+</main>
+
+  </div>
+
+  <script src="app-local.js"></script>
+</body>
+</html>

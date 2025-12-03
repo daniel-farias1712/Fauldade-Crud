@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Notificações Psicólogo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do psicólogo">
+        <a href="psicologo-gamificacao.html">Gamificação</a>
+        <a href="psicologo-notificacoes.html" class="active">Notificações</a>
+        <a href="psicologo-agenda-mes.html">Agenda</a>
+        <a href="psicologo-pacientes.html">Pacientes</a>
+        <a href="psicologo-perfil.html">Perfil</a>
+        <button id="btn-sair" class="btn btn-danger" type="button">Sair</button>
+      </nav>
+    </header>
+
+    <main class="app-main">
+  <header class="list-header">
+    <div>
+      <h1>Notificações</h1>
+      <p class="helper-text">
+        Confirme marcações, cancelamentos e alterações de consultas com seus pacientes.
+      </p>
+    </div>
+  </header>
+
+  <section class="lista-notificacoes notifications-list" aria-label="Notificações recentes">
+    <!-- preenchido via JavaScript -->
+  </section>
+</main>
+
+  </div>
+  <script src="app-local.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Pacientes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do psicólogo">
+        <a href="psicologo-gamificacao.html">Gamificação</a>
+        <a href="psicologo-notificacoes.html">Notificações</a>
+        <a href="psicologo-agenda-mes.html">Agenda</a>
+        <a href="psicologo-pacientes.html" class="active">Pacientes</a>
+        <a href="psicologo-perfil.html">Perfil</a>
+        <!-- botão sair tratado pelo JS -->
+        <button id="btn-sair" class="btn btn-danger" type="button">Sair</button>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <header class="list-header">
+        <h1>Pacientes</h1>
+        <form class="search-form" role="search">
+          <label class="sr-only" for="busca-pacientes">Buscar pacientes</label>
+          <div class="search-input-wrapper">
+            <span class="search-icon">Q</span>
+            <input
+              id="busca-pacientes"
+              class="search-input"
+              type="search"
+              name="q"
+              placeholder="Pesquise por paciente"
+            >
+          </div>
+        </form>
+      </header>
+
+      <!-- CONTÊINER QUE O JS VAI PREENCHER -->
+      <section class="lista-pacientes list-grid" aria-label="Lista de pacientes">
+        <p class="helper-text">Carregando pacientes...</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app-local.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Psicólogo Antônio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do paciente">
+        <a href="paciente-gamificacao.html">Gamificação</a>
+        <a href="paciente-notificacoes.html">Notificações</a>
+        <a href="paciente-agenda-mes.html">Agendamento</a>
+        <a href="paciente-lista-psicologos.html" class="active">Psicólogos</a>
+        <a href="paciente-perfil.html">Perfil</a>
+        <a href="#" id="btn-sair" class="btn btn-danger">Sair</a>
+
+      </nav>
+    </header>
+
+    <main class="app-main app-card-wide">
+  <section class="profile-block" aria-label="Dados do psicólogo selecionado" style="display: flex; gap: 24px; align-items: flex-start;">
+    <!-- Avatar / foto -->
+    <div>
+      <div class="avatar-circle">
+        <span class="avatar-inicial-psi">P</span>
+      </div>
+    </div>
+
+    <!-- Dados principais -->
+    <div style="flex: 1;">
+      <p>
+        <strong class="psi-nome">Psicólogo</strong>
+      </p>
+      <p>
+        Telefone:
+        <span class="psi-telefone">(xx) xxxxx-xxxx</span>
+      </p>
+      <p>
+        CRP:
+        <span class="psi-crp">XX/XXXXXX</span>
+      </p>
+      <p>
+        Especialidade:
+        <span class="psi-especialidade">xxxxxxxx</span>
+      </p>
+      <p>
+        Localização:
+        <span class="psi-localizacao">não informada</span>
+      </p>
+
+      <p style="margin-top: 12px;">
+        <span class="psi-bio">
+          Estudei na faculdade X e adquiri experiência em atendimento clínico.
+        </span>
+      </p>
+
+      <p style="margin-top: 8px;">
+        Valor da consulta:
+        <span class="psi-valor">xxxx / hora</span>
+      </p>
+
+      <div class="form-group" style="margin-top: 16px;">
+        <a href="paciente-agenda-mes.html" class="btn btn-primary">
+          Agendar consulta
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+    <footer class="app-footer">
+      <p>&copy; 2025 Psiagenda. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script src="app-local.js"></script>
+</body>
+</html>

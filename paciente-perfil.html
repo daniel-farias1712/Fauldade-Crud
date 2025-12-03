@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Perfil Paciente</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+  <div class="app-header-title">Psiagenda</div>
+  <nav class="app-header-nav">
+    <a href="paciente-gamificacao.html">Gamificação</a>
+    <a href="paciente-notificacoes.html">Notificações</a>
+    <a href="paciente-agenda-mes.html">Agendamento</a>
+    <a href="paciente-lista-psicologos.html">Psicólogos</a>
+    <a href="paciente-perfil.html" class="active">Perfil</a>
+    <a href="#" class="btn btn-danger btn-sair">Sair</a>
+  </nav>
+</header>
+
+    <main class="app-main app-card-wide">
+      <!-- Dados básicos do paciente (preenchidos via JS) -->
+      <section class="profile-block" aria-label="Dados do paciente">
+        <p><strong class="paciente-nome">Fulano de Tal</strong></p>
+        <p class="paciente-telefone">(xx) xxxxx-xxxx</p>
+        <p>E-mail: <span class="paciente-email">seu@exemplo.com</span></p>
+        <p>CPF: <span class="paciente-cpf">000.000.000-00</span></p>
+        <p>Data de nascimento: <span class="paciente-nascimento">00/00/0000</span></p>
+      </section>
+
+      <!-- Como você está se sentindo -->
+      <section class="profile-block" aria-label="Como você está se sentindo">
+        <p><strong>Como você está se sentindo</strong></p>
+
+        <!-- Barra de humor -->
+        <div class="mood-section">
+          <div class="mood-options">
+            <button type="button" class="mood-item" data-mood="😡" aria-label="Com raiva">😡</button>
+            <button type="button" class="mood-item" data-mood="😐" aria-label="Neutro">😐</button>
+            <button type="button" class="mood-item" data-mood="😭" aria-label="Triste">😭</button>
+            <button type="button" class="mood-item" data-mood="🙂" aria-label="Feliz">🙂</button>
+            <button type="button" class="mood-item" data-mood="😁" aria-label="Muito feliz">😁</button>
+          </div>
+        </div>
+
+        <!-- Campo oculto que guarda o emoji selecionado -->
+        <input type="hidden" id="paciente-humor-emoji">
+
+        <!-- Texto que o usuário escreve -->
+        <div class="form-group" style="margin-top: 12px;">
+          <label class="form-label" for="paciente-humor-texto">
+            Conte um pouco sobre você, sua rotina e o que você espera da terapia.
+          </label>
+          <textarea
+            id="paciente-humor-texto"
+            class="form-textarea"
+            rows="4"
+            placeholder="Esse texto pode ajudar o psicólogo a entender melhor sua situação."
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <button type="button" class="btn btn-primary btn-salvar-humor">
+            Salvar registro de hoje
+          </button>
+        </div>
+
+        <p class="helper-text paciente-humor-ultimo">
+          <!-- aqui aparecerá 'Último registro em ...' via JS -->
+        </p>
+      </section>
+
+      <section class="profile-block" aria-label="Fale conosco">
+        <p><strong>Fale conosco</strong></p>
+        <p>
+          Se desejar excluir sua conta ou atualizar dados sensíveis,
+          entre em contato com sua clínica ou responsável pelo sistema.
+        </p>
+      </section>
+    </main>
+  </div>
+  <script src="app-local.js"></script>
+</body>
+</html>

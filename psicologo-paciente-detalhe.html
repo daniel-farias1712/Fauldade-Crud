@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Detalhe do Paciente</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do psicólogo">
+        <a href="psicologo-gamificacao.html">Gamificação</a>
+        <a href="psicologo-notificacoes.html">Notificações</a>
+        <a href="psicologo-agenda-mes.html">Agenda</a>
+        <a href="psicologo-pacientes.html" class="active">Pacientes</a>
+        <a href="psicologo-perfil.html">Perfil</a>
+        <button id="btn-sair" class="btn btn-danger" type="button">Sair</button>
+      </nav>
+    </header>
+
+    <main class="app-main app-card-wide">
+  <header class="profile-block">
+    <h1 class="paciente-nome">Nome do paciente</h1>
+    <p class="helper-text">
+      Histórico e informações principais do paciente.
+    </p>
+  </header>
+
+  <section class="profile-block" aria-label="Informações do paciente">
+    <p><strong>Contato</strong></p>
+    <p><strong>Telefone:</strong> <span class="paciente-telefone">(xx) xxxxx-xxxx</span></p>
+    <p><strong>E-mail:</strong> <span class="paciente-email">email@exemplo.com</span></p>
+    <p><strong>Documento:</strong> <span class="paciente-documento">Não informado</span></p>
+    <p><strong>Data de nascimento:</strong> <span class="paciente-nascimento">Não informada</span></p>
+  </section>
+
+  <section class="profile-block" aria-label="Anotações do paciente">
+    <p><strong>Anotações</strong></p>
+    <div class="paciente-anotacoes"></div>
+  </section>
+
+  <section class="profile-block" aria-label="Como o paciente está se sentindo">
+  <p><strong>Como o paciente está se sentindo</strong></p>
+  <p class="paciente-humor-visual"></p>
+</section>
+
+
+  <div class="form-group">
+    <a href="psicologo-pacientes.html" class="btn btn-secondary">Voltar para lista</a>
+    <button class="btn btn-primary btn-nova-anotacao" type="button">
+      Registrar nova anotação
+    </button>
+  </div>
+</main>
+
+  </div>
+
+  <script src="app-local.js"></script>
+</body>
+</html>

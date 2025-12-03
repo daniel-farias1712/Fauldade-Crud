@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Psiagenda - Gamificação Psicólogo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header-title">Psiagenda</div>
+      <nav class="app-header-nav" aria-label="Navegação principal do psicólogo">
+        <a href="psicologo-gamificacao.html" class="active">Gamificação</a>
+        <a href="psicologo-notificacoes.html">Notificações</a>
+        <a href="psicologo-agenda-mes.html">Agenda</a>
+        <a href="psicologo-pacientes.html">Pacientes</a>
+        <a href="psicologo-perfil.html">Perfil</a>
+        <button id="btn-sair" class="btn btn-danger" type="button">Sair</button>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <h1>Sua pontuação</h1>
+      <p class="helper-text">
+        Acompanhe seus pontos e nível na plataforma.
+      </p>
+
+      <section class="gamificacao-card" aria-label="Resumo de gamificação">
+        <p>Pontos: <strong class="gamificacao-pontos">0</strong></p>
+        <p>Nível: <strong class="gamificacao-nivel">1</strong></p>
+      </section>
+
+      <h2 style="margin-top: 24px;">Dinâmicas sugeridas</h2>
+      <p class="helper-text">
+        Cadastre atividades que os pacientes poderão realizar na área de gamificação.
+      </p>
+
+      <!-- será preenchido via JS com os exercícios base -->
+      <section class="dynamics-list" aria-label="Dinâmicas cadastradas">
+      </section>
+
+      <div style="margin-top: 16px;">
+        <button
+          class="btn btn-primary"
+          type="button"
+          aria-label="Adicionar nova dinâmica"
+          id="btn-add-dinamica"
+        >
+          +
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <script src="app-local.js"></script>
+</body>
+</html>
